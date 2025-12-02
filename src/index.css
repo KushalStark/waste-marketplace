@@ -1,0 +1,243 @@
+@import "tailwindcss";
+.leaflet-container {
+    height: 350px;
+    width: 100%;
+    border-radius: 15px;
+  }
+  
+  .custom-calendar {
+    background: rgba(0, 20, 20, 0.6);
+    border: 1px solid #00ff9e;
+    border-radius: 12px;
+    color: #fff !important;
+    padding: 10px;
+    box-shadow: 0 0 12px rgba(0,255,160,0.4);
+  }
+  
+  .custom-calendar .Calendar__day {
+    color: #00ff9d98 !important;
+  }
+  
+  .custom-calendar .Calendar__day.-today {
+    border: 1px solid #00ff9e !important;
+  }
+  
+  .custom-calendar .Calendar__day.-selected {
+    background: #00ff9e !important;
+    color: #000 !important;
+  }
+  
+  .custom-calendar .Calendar__weekDays {
+    color: #00ff9e !important;
+    text-transform: uppercase;
+  }
+  body {
+    background: #f5f6fa !important;
+    font-family: 'Inter', sans-serif;
+    color: #333;
+  }
+  
+  .card {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.06);
+    padding: 20px;
+  }
+  
+  .shadow-soft {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+  
+  .round-xl {
+    border-radius: 14px;
+  }
+  
+  
+  .stat-number {
+    @apply text-2xl font-semibold text-gray-800;
+  }
+  
+  .subtext {
+    @apply text-sm text-gray-500;
+  }
+  
+  .sidebar-item {
+    @apply flex items-center gap-3 text-gray-700 hover:text-purple-600 hover:bg-purple-100 
+           py-2 px-3 rounded-md cursor-pointer;
+  }
+  .online-dot {
+    background: #22c55e;
+    box-shadow: 0 0 6px  #22c55e;
+  }
+  .online-pulse {
+    animation: pulse 1.6s infinite ease-in-out;
+  }
+  
+  @keyframes pulse {
+    0% { transform: scale(.9); }
+    50% { transform: scale(1.15); }
+    100% { transform: scale(.9); }
+  }
+  :root {
+    color-scheme: light;
+  }
+  
+  .dark {
+    color-scheme: dark;
+  }
+  
+  
+  .sidebar-btn {
+    @apply flex items-center gap-3 text-gray-700 hover:bg-gray-200 px-3 py-2.5 rounded-md w-full text-sm transition;
+  }
+  
+  .icon {
+    @apply w-5 h-5 text-gray-500;
+  }
+  
+  .sidebar-btn:hover .icon {
+    @apply text-gray-700;
+  }
+  .sidebar-btn {
+    @apply flex items-center gap-3 text-gray-700 hover:bg-gray-200 px-3 py-2.5 rounded-md w-full text-sm transition;
+  }
+  
+  .icon {
+    @apply w-5 h-5 text-gray-500;
+  }
+  
+  .sidebar-btn:hover .icon {
+    @apply text-gray-700;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-6px); }
+    to   { opacity: 1; transform: translateY(0px); }
+  }
+  
+  .animate-fadeIn {
+    animation: fadeIn 0.18s ease-out;
+  }
+  
+  .glass {
+    background: rgba(255,255,255,0.55);
+    backdrop-filter: blur(18px);
+  }
+  
+  .dark .glass {
+    background: rgba(10,10,10,0.55);
+    backdrop-filter: blur(18px);
+  }
+  /* CALENDAR CONTAINER */
+.cyber-calendar {
+  border: 1px solid rgba(0,255,150,0.25);
+  border-radius: 14px;
+  box-shadow: 0 0 20px rgba(0,255,150,0.1);
+}
+
+/* BASE CALENDAR STYLE */
+.customCalendar {
+  width: 100%;
+  background: transparent !important;
+  border: none !important;
+  color: #00ffaa !important;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* HEADER (month & arrows) */
+.customCalendar .react-calendar__navigation button {
+  color: #00ff9e !important;
+  font-weight: 600;
+  font-size: 15px;
+  text-shadow: 0 0 8px rgba(0,255,170,0.8);
+  transition: 0.25s;
+  border-radius: 8px;
+}
+
+.customCalendar .react-calendar__navigation button:hover {
+  background: rgba(0,255,170,0.12) !important;
+  box-shadow: 0 0 10px rgba(0,255,170,0.4);
+}
+
+/* DAYS */
+.customCalendar .react-calendar__month-view__days__day {
+  color: #1db954 !important;
+  font-size: 14px;
+  border-radius: 8px;
+  transition: 0.22s;
+}
+
+.customCalendar .react-calendar__month-view__days__day:hover {
+  background: rgba(0,255,170,0.08) !important;
+  transform: scale(1.15);
+  box-shadow: 0 0 8px rgba(0,255,170,0.4);
+  border-radius: 10px;
+}
+
+/* THE SELECTED DAY */
+.customCalendar .react-calendar__tile--active {
+  background: linear-gradient(135deg, #00ff9e, #00ffaa) !important;
+  color: #000 !important;
+  font-weight: bold;
+  transform: scale(1.2);
+  box-shadow: 0 0 14px rgba(0,255,170,0.8);
+  border-radius: 10px;
+}
+
+/* TODAY */
+.customCalendar .react-calendar__tile--now {
+  border: 1px solid rgba(0,255,170,0.4) !important;
+  border-radius: 10px;
+  color: #00ff9e !important;
+  font-weight: 600;
+  text-shadow: 0 0 6px rgba(0,255,140,0.7);
+}
+
+/* WEEK LABELS */
+.customCalendar .react-calendar__month-view__weekdays__weekday {
+  color: #22ff99 !important;
+  text-transform: uppercase;
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+/* DARK MODE SUPPORT */
+.dark .customCalendar .react-calendar__month-view__days__day {
+  color: #77ffbb !important;
+}
+
+.dark .customCalendar .react-calendar__month-view__weekdays__weekday {
+  color: #77ffbb !important;
+}
+
+.dark .customCalendar .react-calendar__navigation button {
+  color: #77ffbb !important;
+}
+.glass {
+  backdrop-filter: blur(14px);
+  background: rgba(0, 15, 8, 0.55);
+  border: 1px solid rgba(0, 255, 150, 0.2);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.5s ease-out;
+}
+@keyframes shakeX {
+  0% { transform: translateX(-8px); }
+  25% { transform: translateX(8px); }
+  50% { transform: translateX(-8px); }
+  75% { transform: translateX(8px); }
+  100% { transform: translateX(0); }
+}
+
+.animate-shakeX {
+  animation: shakeX 0.45s ease-in-out;
+}
+
+
+  
+  
